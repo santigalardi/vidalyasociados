@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colores de marca */
+  --color-vidal-navy: #0F172A;
+  --color-vidal-gold: #C5A059;
+  --color-vidal-gold-dark: #A38448;
+  --color-vidal-slate: #94A3B8;
+
+  /* Tipografía (opcional pero recomendado) */
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
